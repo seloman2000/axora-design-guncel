@@ -1,13 +1,13 @@
 {
-  "kod": 24,
-  "ad": "0.9.1",
-  "apk": "axora-design-0.9.1.apk",
-  "boyut": 410298,
-  "sha256": "9660a4f2172f6041cbbb9c17d54de77a0c1d837298cb6b482cfcfbd8bfafc926",
+  "kod": 25,
+  "ad": "0.10.0",
+  "apk": "axora-design-0.10.0.apk",
+  "boyut": 447162,
+  "sha256": "27971b77bb60035f81401241f4608da71e308879dfdff0bbe37c55ef220d394b",
   "enAz": 24,
   "not": [
-    "Her işlem anında kaydedilir, silinen projeler 30 gün bekler",
-    "Büyük modellerde seçme ve taşıma hızlandı",
-    "Uygulama içinden güncellemenin ilk denemesi"
+    "Plan, kesit ve görünüşler ölçekli PDF pafta olarak kaydedilir",
+    "Dışa aktar > PDF pafta: kâğıt ve ölçek seç, önizle, kaydet",
+    "Kapı açılışı, kuzey oku ve çizgisel ölçek kendiliğinden gelir"
   ]
 }
