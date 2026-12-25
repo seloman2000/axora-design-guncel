@@ -1,0 +1,13 @@
+{
+  "kod": 24,
+  "ad": "0.9.1",
+  "apk": "axora-design-0.9.1.apk",
+  "boyut": 410298,
+  "sha256": "9660a4f2172f6041cbbb9c17d54de77a0c1d837298cb6b482cfcfbd8bfafc926",
+  "enAz": 24,
+  "not": [
+    "Her işlem anında kaydedilir, silinen projeler 30 gün bekler",
+    "Büyük modellerde seçme ve taşıma hızlandı",
+    "Uygulama içinden güncellemenin ilk denemesi"
+  ]
+}
