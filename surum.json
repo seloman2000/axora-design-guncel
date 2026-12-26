@@ -1,13 +1,13 @@
 {
-  "kod": 38,
-  "ad": "0.23.0",
-  "apk": "axora-design-0.23.0.apk",
-  "boyut": 795322,
-  "sha256": "b9094e992dc097b00812797b70feb12c18ff5cfe30a29f6349a0c6f267638fa2",
+  "kod": 39,
+  "ad": "0.24.0",
+  "apk": "axora-design-0.24.0.apk",
+  "boyut": 807610,
+  "sha256": "07a3b166b8d771859591b548c1132942357e2968eb02e9ec88b27a5784985f76",
   "enAz": 24,
   "not": [
-    "Çizim eksenlerini taşı ve döndür: eğik yapıyı kendi yönünde çiz",
-    "Görünüm’de sis: uzaktaki parçalar yumuşakça solar",
-    "IFC (BIM) ve 3MF (3B baskı) olarak dışa aktar"
+    "Fotoğraf eşleştir: bina fotoğrafının üstüne gerçek ölçüyle çiz",
+    "Fotoğraftan kapla: cepheyi kendi fotoğrafıyla giydir",
+    "Fotomontaj: yapını ışığı ve gölgesiyle fotoğrafın içine koy"
   ]
 }
