@@ -1,13 +1,13 @@
 {
-  "kod": 40,
-  "ad": "0.25.0",
-  "apk": "axora-design-0.25.0.apk",
-  "boyut": 815802,
-  "sha256": "03649d3aff884fd4e19a46f5ce9ed1e6f9483422b4a4e6a2c760bcfcf27771cb",
+  "kod": 41,
+  "ad": "0.26.0",
+  "apk": "axora-design-0.26.0.apk",
+  "boyut": 828090,
+  "sha256": "e91dda589716192d1f194d5ff66d18f56f07e72b64c0b61edbcbc5ff51828fba",
   "enAz": 24,
   "not": [
-    "Ölçüler: duvar, merdiven, çatı, korkuluk ve döşemenin ölçüsü sonradan değişir",
-    "Metraj: duvarlar kalınlığına göre uzunluk, alan ve hacim",
-    "Penceresi büyüyen duvarda cam rengi artık bozulmaz"
+    "Aks: tek dokunuşla ızgara, paftada balon ve ölçü",
+    "Kolon ve kiriş: akslara ve kolonlara tek düğmeyle",
+    "Metraj: beton ve kalıp"
   ]
 }
