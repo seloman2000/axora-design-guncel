@@ -1,13 +1,13 @@
 {
-  "kod": 45,
-  "ad": "0.30.0",
-  "apk": "axora-design-0.30.0.apk",
-  "boyut": 860858,
-  "sha256": "809faf4bb7a1a07901010e916aada2da806f66acda043872aee8e7bc0c1b6012",
+  "kod": 46,
+  "ad": "0.31.0",
+  "apk": "axora-design-0.31.0.apk",
+  "boyut": 881338,
+  "sha256": "eaf156cef84c754055ae922a068bd992101dc7129c9754fee74ba6da471023c1",
   "enAz": 24,
   "not": [
-    "Planın, kesitin ve görünüşün altına gölge ya da malzeme rengi konur",
-    "Kesilen duvar ve döşeme malzemesine göre taranır; tarama DXF'e de geçer",
-    "Kırık kesitte de çalışır; çizgi ve yazılar keskin kalır"
+    "TKGM’den inen KML ya da köşe listesiyle parsel açılır, elle de çizilir.",
+    "TAKS, KAKS, yükseklik ve çekme sınırı modelden hesaplanır.",
+    "Vaziyet planı PDF ve DXF olarak çıkar."
   ]
 }
