@@ -1,13 +1,13 @@
 {
-  "kod": 29,
-  "ad": "0.14.0",
-  "apk": "axora-design-0.14.0.apk",
-  "boyut": 504506,
-  "sha256": "5ecc7973737cd83bd0b0915a0359ea0d3bd6d384c5fe9a68796695777f80abaf",
+  "kod": 30,
+  "ad": "0.15.0",
+  "apk": "axora-design-0.15.0.apk",
+  "boyut": 561850,
+  "sha256": "d63d50305a611d6bd50926ed635eb4d11061cf75508f43e9bf0e41fdcf3aa08d",
   "enAz": 24,
   "not": [
-    "Kesit çizgisi: kalemle iki nokta, yapı oradan açılır",
-    "Kesiti ölçekli PDF ya da JPEG olarak al, birlikte paylaş",
-    "Planda kesitin yeri A–A işaretiyle görünür"
+    "SketchUp (SKP), GLB, OBJ, DAE, STL ve PLY dosyaları açılır",
+    "“Model ekle” ile hazır modeli çizimine grup olarak koy",
+    "Renkli OBJ ve dokulu DAE artık görselleriyle birlikte verilir"
   ]
 }
