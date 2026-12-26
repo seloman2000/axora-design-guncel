@@ -1,13 +1,13 @@
 {
-  "kod": 33,
-  "ad": "0.18.0",
-  "apk": "axora-design-0.18.0.apk",
-  "boyut": 635578,
-  "sha256": "69081f5eb05dc69bf19319ee3213a267525ae3acfb0c8929eb7f866e79957384",
+  "kod": 34,
+  "ad": "0.19.0",
+  "apk": "axora-design-0.19.0.apk",
+  "boyut": 729786,
+  "sha256": "4653d44c0dfd3829f21281ebc3e88ebed43058f7e75e13180bf540f06d08b172",
   "enAz": 24,
   "not": [
-    "Paftada kendiliğinden ölçü sıraları, oda adları ve alanları; DXF",
-    "Metraj: oda, kapı, pencere, malzeme listesi; Excel dosyası",
-    "Yazı aracında Mahal: odaya dokun, adını seç, alanı yazılsın"
+    "SketchUp dosyası (.skp) açılır, döner, ölçülür; dosyaya dokununca AXORA açılır",
+    "Araç çubuğunu tut; sola, sağa ya da yukarı sürükle",
+    "Malzemeye basılı tut: ölçeği, yönü ve açısı açılır"
   ]
 }
