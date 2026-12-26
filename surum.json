@@ -1,13 +1,13 @@
 {
-  "kod": 43,
-  "ad": "0.28.0",
-  "apk": "axora-design-0.28.0.apk",
-  "boyut": 848570,
-  "sha256": "41af7b89a40c407d0fcd82ebfc25b0c2a42dfbe799cde846f1b69c1f50005f68",
+  "kod": 44,
+  "ad": "0.29.0",
+  "apk": "axora-design-0.29.0.apk",
+  "boyut": 856762,
+  "sha256": "0a4b15c4261ebd0738290458e841ed1da8c15324685e67e0f42dada43016f4a0",
   "enAz": 24,
   "not": [
-    "Sunum paftası: planlar, kesitler, 3B görüntüler ve başlık tek kâğıtta",
-    "Öğeleri kalemle taşı, hizala, büyüt; kendi resmini ekle",
-    "PDF, JPEG ve PNG olarak kaydet; ışıklı görüntüyü paftaya koy"
+    "Gölge tablosu: seçtiğin gün ve saatlerin gölgeleri yan yana.",
+    "Güneş süresi haritası: bir yere dokun, kaç saat güneş aldığını gör.",
+    "Çatının türü, yönü ve kalkanı sonradan panelden değişir."
   ]
 }
