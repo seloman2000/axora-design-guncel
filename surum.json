@@ -1,13 +1,13 @@
 {
-  "kod": 30,
-  "ad": "0.15.0",
-  "apk": "axora-design-0.15.0.apk",
-  "boyut": 561850,
-  "sha256": "d63d50305a611d6bd50926ed635eb4d11061cf75508f43e9bf0e41fdcf3aa08d",
+  "kod": 31,
+  "ad": "0.16.0",
+  "apk": "axora-design-0.16.0.apk",
+  "boyut": 606906,
+  "sha256": "5e6a4832230d7d29560f76f0a97ad4a32b265ad893184775a1239f03e8095d62",
   "enAz": 24,
   "not": [
-    "SketchUp (SKP), GLB, OBJ, DAE, STL ve PLY dosyaları açılır",
-    "“Model ekle” ile hazır modeli çizimine grup olarak koy",
-    "Renkli OBJ ve dokulu DAE artık görselleriyle birlikte verilir"
+    "Kitaplık: 48 hazır nesne; koltuk, dolap, ağaç duvara ve birbirine yapışarak konur",
+    "3B yazı: duvara, zemine ya da ayakta; sonradan değiştirilir",
+    "Kendi kitaplığın: çizdiğin parçayı sakla, başka projede kullan"
   ]
 }
