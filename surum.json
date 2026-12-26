@@ -1,13 +1,13 @@
 {
-  "kod": 42,
-  "ad": "0.27.0",
-  "apk": "axora-design-0.27.0.apk",
-  "boyut": 836282,
-  "sha256": "bddcb6c3a6f2e9cde955d8b6fe296f780fc33ddec7220a0bc70ae39ad2b63a06",
+  "kod": 43,
+  "ad": "0.28.0",
+  "apk": "axora-design-0.28.0.apk",
+  "boyut": 848570,
+  "sha256": "41af7b89a40c407d0fcd82ebfc25b0c2a42dfbe799cde846f1b69c1f50005f68",
   "enAz": 24,
   "not": [
-    "Kapı: çift kanat, camlı, sürgülü. Pencere: açılır, sürme, vasistas, kareli",
-    "Menteşe, açılış yönü ve açık duruş şeritten ve panelden değişir",
-    "Plan ve IFC, kanadın 3B’de açıldığı yönü gösterir"
+    "Sunum paftası: planlar, kesitler, 3B görüntüler ve başlık tek kâğıtta",
+    "Öğeleri kalemle taşı, hizala, büyüt; kendi resmini ekle",
+    "PDF, JPEG ve PNG olarak kaydet; ışıklı görüntüyü paftaya koy"
   ]
 }
