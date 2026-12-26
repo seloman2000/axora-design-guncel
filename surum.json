@@ -1,13 +1,13 @@
 {
-  "kod": 39,
-  "ad": "0.24.0",
-  "apk": "axora-design-0.24.0.apk",
-  "boyut": 807610,
-  "sha256": "07a3b166b8d771859591b548c1132942357e2968eb02e9ec88b27a5784985f76",
+  "kod": 40,
+  "ad": "0.25.0",
+  "apk": "axora-design-0.25.0.apk",
+  "boyut": 815802,
+  "sha256": "03649d3aff884fd4e19a46f5ce9ed1e6f9483422b4a4e6a2c760bcfcf27771cb",
   "enAz": 24,
   "not": [
-    "Fotoğraf eşleştir: bina fotoğrafının üstüne gerçek ölçüyle çiz",
-    "Fotoğraftan kapla: cepheyi kendi fotoğrafıyla giydir",
-    "Fotomontaj: yapını ışığı ve gölgesiyle fotoğrafın içine koy"
+    "Ölçüler: duvar, merdiven, çatı, korkuluk ve döşemenin ölçüsü sonradan değişir",
+    "Metraj: duvarlar kalınlığına göre uzunluk, alan ve hacim",
+    "Penceresi büyüyen duvarda cam rengi artık bozulmaz"
   ]
 }
