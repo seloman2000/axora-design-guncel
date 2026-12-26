@@ -1,13 +1,13 @@
 {
-  "kod": 37,
-  "ad": "0.22.0",
-  "apk": "axora-design-0.22.0.apk",
-  "boyut": 787130,
-  "sha256": "43d113d5b0695e72b63a35cd0092fd6c60f368fb125974a148798e6f01d5883a",
+  "kod": 38,
+  "ad": "0.23.0",
+  "apk": "axora-design-0.23.0.apk",
+  "boyut": 795322,
+  "sha256": "b9094e992dc097b00812797b70feb12c18ff5cfe30a29f6349a0c6f267638fa2",
   "enAz": 24,
   "not": [
-    "Eskiz: baktığın görünüşün üstüne kalemle çiz, perspektif cetveli kullan",
-    "Tur videosu: sahneler arasında gez, çevresinde dön, gün boyu gölge (MP4)",
-    "Açık menülerde ve bildirimlerde küçük düzeltmeler"
+    "Çizim eksenlerini taşı ve döndür: eğik yapıyı kendi yönünde çiz",
+    "Görünüm’de sis: uzaktaki parçalar yumuşakça solar",
+    "IFC (BIM) ve 3MF (3B baskı) olarak dışa aktar"
   ]
 }
