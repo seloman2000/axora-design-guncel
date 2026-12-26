@@ -1,13 +1,13 @@
 {
-  "kod": 32,
-  "ad": "0.17.0",
-  "apk": "axora-design-0.17.0.apk",
-  "boyut": 623290,
-  "sha256": "e16079a61cd865f11967cd60310b5c1ac6f532a8bb8c6feb42f3226b8e218865",
+  "kod": 33,
+  "ad": "0.18.0",
+  "apk": "axora-design-0.18.0.apk",
+  "boyut": 635578,
+  "sha256": "69081f5eb05dc69bf19319ee3213a267525ae3acfb0c8929eb7f866e79957384",
   "enAz": 24,
   "not": [
-    "Kırma ve tek eğimli çatı; L, U ve döner merdiven",
-    "Arazi: kalemle tepe ve çukur yap, eş yükselti çiz, yolu araziye indir",
-    "Sığdır ekranı doldurur; katı oyma, bölme ve kesişim çizgileri"
+    "Paftada kendiliğinden ölçü sıraları, oda adları ve alanları; DXF",
+    "Metraj: oda, kapı, pencere, malzeme listesi; Excel dosyası",
+    "Yazı aracında Mahal: odaya dokun, adını seç, alanı yazılsın"
   ]
 }
