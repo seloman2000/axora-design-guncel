@@ -1,13 +1,13 @@
 {
-  "kod": 35,
-  "ad": "0.20.0",
-  "apk": "axora-design-0.20.0.apk",
-  "boyut": 737978,
-  "sha256": "d5436e3ddf9e5b54a5171f218c73267d102b69910a72c155f1789f5d4bfeca77",
+  "kod": 36,
+  "ad": "0.21.0",
+  "apk": "axora-design-0.21.0.apk",
+  "boyut": 758458,
+  "sha256": "0d1ae9bd426f08cb5d604e587e873e608aa603bb285730a8931ef5ce6fcb0caa",
   "enAz": 24,
   "not": [
-    "Diz: nesneyi yol boyunca, ızgarada ya da yüzeye serperek çoğalt",
-    "Korkuluk: köşe köşe çiz ya da kenara dokun; merdivene de eklenir",
-    "Merkezden çizilen yay artık daire dilimi olabilir"
+    "Işıklı görüntü: baktığın yerin yumuşak ışıklı, gerçeğe yakın resmini çeker.",
+    "Güneşli, bulutlu ya da akşam seç; güneşin yerini kadranda sürükle.",
+    "Gölge açıkken cam artık güneşi içeri alıyor."
   ]
 }
