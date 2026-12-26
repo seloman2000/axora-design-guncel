@@ -1,13 +1,13 @@
 {
-  "kod": 26,
-  "ad": "0.11.0",
-  "apk": "axora-design-0.11.0.apk",
-  "boyut": 459450,
-  "sha256": "0a05bdd7ad3d8ea724f82790ddb4ebc965a6a0b64386fd2353a1e2794d28ef39",
+  "kod": 27,
+  "ad": "0.12.0",
+  "apk": "axora-design-0.12.0.apk",
+  "boyut": 484026,
+  "sha256": "4758fcffe8a453c925541e33ca13c8cbe5b64a879abdd3a3d3618ec0779717a9",
   "enAz": 24,
   "not": [
-    "Boya: parmakla da boyar, rengi panelden sürükle, seçimin tamamını boya",
-    "Kendi görselini yüzeye döşe ya da logonu istediğin yere koy",
-    "Dokunun yerini, açısını ve boyunu kalemle ayarla"
+    "Ölç: mesafe, açı, alan, kılavuz; gerçek boyu yazınca çizim ölçüye gelir",
+    "Aynala, kopyala, kes, yapıştır: projeler arasında da çalışır",
+    "Kenar ve köşe yuvarla, pahla, eşit böl, benzerlerini seç"
   ]
 }
