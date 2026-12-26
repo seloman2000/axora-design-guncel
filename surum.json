@@ -1,13 +1,13 @@
 {
-  "kod": 27,
-  "ad": "0.12.0",
-  "apk": "axora-design-0.12.0.apk",
-  "boyut": 484026,
-  "sha256": "4758fcffe8a453c925541e33ca13c8cbe5b64a879abdd3a3d3618ec0779717a9",
+  "kod": 28,
+  "ad": "0.13.0",
+  "apk": "axora-design-0.13.0.apk",
+  "boyut": 496314,
+  "sha256": "7eecdba6fc460f729bb86fd3d634987b1775d6e8efc9140ea705d19f7a0f6eaf",
   "enAz": 24,
   "not": [
-    "Ölç: mesafe, açı, alan, kılavuz; gerçek boyu yazınca çizim ölçüye gelir",
-    "Aynala, kopyala, kes, yapıştır: projeler arasında da çalışır",
-    "Kenar ve köşe yuvarla, pahla, eşit böl, benzerlerini seç"
+    "Kamera modu: modelin içinde göz hizasında durulur, bakılır, yürünür",
+    "Lens, çerçeve ve ızgara seçilir, düşeyler dik tutulur",
+    "Fotoğraf galeriye yazılır, paylaşılır, sahne olarak saklanır"
   ]
 }
