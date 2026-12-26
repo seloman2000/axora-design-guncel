@@ -1,13 +1,13 @@
 {
-  "kod": 25,
-  "ad": "0.10.0",
-  "apk": "axora-design-0.10.0.apk",
-  "boyut": 447162,
-  "sha256": "27971b77bb60035f81401241f4608da71e308879dfdff0bbe37c55ef220d394b",
+  "kod": 26,
+  "ad": "0.11.0",
+  "apk": "axora-design-0.11.0.apk",
+  "boyut": 459450,
+  "sha256": "0a05bdd7ad3d8ea724f82790ddb4ebc965a6a0b64386fd2353a1e2794d28ef39",
   "enAz": 24,
   "not": [
-    "Plan, kesit ve görünüşler ölçekli PDF pafta olarak kaydedilir",
-    "Dışa aktar > PDF pafta: kâğıt ve ölçek seç, önizle, kaydet",
-    "Kapı açılışı, kuzey oku ve çizgisel ölçek kendiliğinden gelir"
+    "Boya: parmakla da boyar, rengi panelden sürükle, seçimin tamamını boya",
+    "Kendi görselini yüzeye döşe ya da logonu istediğin yere koy",
+    "Dokunun yerini, açısını ve boyunu kalemle ayarla"
   ]
 }
