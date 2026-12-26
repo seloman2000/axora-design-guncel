@@ -1,13 +1,13 @@
 {
-  "kod": 36,
-  "ad": "0.21.0",
-  "apk": "axora-design-0.21.0.apk",
-  "boyut": 758458,
-  "sha256": "0d1ae9bd426f08cb5d604e587e873e608aa603bb285730a8931ef5ce6fcb0caa",
+  "kod": 37,
+  "ad": "0.22.0",
+  "apk": "axora-design-0.22.0.apk",
+  "boyut": 787130,
+  "sha256": "43d113d5b0695e72b63a35cd0092fd6c60f368fb125974a148798e6f01d5883a",
   "enAz": 24,
   "not": [
-    "Işıklı görüntü: baktığın yerin yumuşak ışıklı, gerçeğe yakın resmini çeker.",
-    "Güneşli, bulutlu ya da akşam seç; güneşin yerini kadranda sürükle.",
-    "Gölge açıkken cam artık güneşi içeri alıyor."
+    "Eskiz: baktığın görünüşün üstüne kalemle çiz, perspektif cetveli kullan",
+    "Tur videosu: sahneler arasında gez, çevresinde dön, gün boyu gölge (MP4)",
+    "Açık menülerde ve bildirimlerde küçük düzeltmeler"
   ]
 }
