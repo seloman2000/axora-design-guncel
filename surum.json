@@ -1,13 +1,13 @@
 {
-  "kod": 44,
-  "ad": "0.29.0",
-  "apk": "axora-design-0.29.0.apk",
-  "boyut": 856762,
-  "sha256": "0a4b15c4261ebd0738290458e841ed1da8c15324685e67e0f42dada43016f4a0",
+  "kod": 45,
+  "ad": "0.30.0",
+  "apk": "axora-design-0.30.0.apk",
+  "boyut": 860858,
+  "sha256": "809faf4bb7a1a07901010e916aada2da806f66acda043872aee8e7bc0c1b6012",
   "enAz": 24,
   "not": [
-    "Gölge tablosu: seçtiğin gün ve saatlerin gölgeleri yan yana.",
-    "Güneş süresi haritası: bir yere dokun, kaç saat güneş aldığını gör.",
-    "Çatının türü, yönü ve kalkanı sonradan panelden değişir."
+    "Planın, kesitin ve görünüşün altına gölge ya da malzeme rengi konur",
+    "Kesilen duvar ve döşeme malzemesine göre taranır; tarama DXF'e de geçer",
+    "Kırık kesitte de çalışır; çizgi ve yazılar keskin kalır"
   ]
 }
