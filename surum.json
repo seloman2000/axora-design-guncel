@@ -1,13 +1,13 @@
 {
-  "kod": 46,
-  "ad": "0.31.0",
-  "apk": "axora-design-0.31.0.apk",
-  "boyut": 881338,
-  "sha256": "eaf156cef84c754055ae922a068bd992101dc7129c9754fee74ba6da471023c1",
+  "kod": 47,
+  "ad": "0.32.0",
+  "apk": "axora-design-0.32.0.apk",
+  "boyut": 889530,
+  "sha256": "f441567fd3964c1979b3849e39b15bba93accfd8a17f7197a058c5e3c60e9095",
   "enAz": 24,
   "not": [
-    "TKGM’den inen KML ya da köşe listesiyle parsel açılır, elle de çizilir.",
-    "TAKS, KAKS, yükseklik ve çekme sınırı modelden hesaplanır.",
-    "Vaziyet planı PDF ve DXF olarak çıkar."
+    "PDF planı altlık olarak serilir; sayfa, bölge ve ölçek seçilir",
+    "Eğik çekilmiş plan fotoğrafı köşelerinden düzelir",
+    "Altlığın üstünden duvar ve oda çizmek kolaylaştı"
   ]
 }
