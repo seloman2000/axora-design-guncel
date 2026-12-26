@@ -1,13 +1,13 @@
 {
-  "kod": 31,
-  "ad": "0.16.0",
-  "apk": "axora-design-0.16.0.apk",
-  "boyut": 606906,
-  "sha256": "5e6a4832230d7d29560f76f0a97ad4a32b265ad893184775a1239f03e8095d62",
+  "kod": 32,
+  "ad": "0.17.0",
+  "apk": "axora-design-0.17.0.apk",
+  "boyut": 623290,
+  "sha256": "e16079a61cd865f11967cd60310b5c1ac6f532a8bb8c6feb42f3226b8e218865",
   "enAz": 24,
   "not": [
-    "Kitaplık: 48 hazır nesne; koltuk, dolap, ağaç duvara ve birbirine yapışarak konur",
-    "3B yazı: duvara, zemine ya da ayakta; sonradan değiştirilir",
-    "Kendi kitaplığın: çizdiğin parçayı sakla, başka projede kullan"
+    "Kırma ve tek eğimli çatı; L, U ve döner merdiven",
+    "Arazi: kalemle tepe ve çukur yap, eş yükselti çiz, yolu araziye indir",
+    "Sığdır ekranı doldurur; katı oyma, bölme ve kesişim çizgileri"
   ]
 }
