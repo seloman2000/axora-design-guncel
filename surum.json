@@ -1,13 +1,13 @@
 {
-  "kod": 34,
-  "ad": "0.19.0",
-  "apk": "axora-design-0.19.0.apk",
-  "boyut": 729786,
-  "sha256": "4653d44c0dfd3829f21281ebc3e88ebed43058f7e75e13180bf540f06d08b172",
+  "kod": 35,
+  "ad": "0.20.0",
+  "apk": "axora-design-0.20.0.apk",
+  "boyut": 737978,
+  "sha256": "d5436e3ddf9e5b54a5171f218c73267d102b69910a72c155f1789f5d4bfeca77",
   "enAz": 24,
   "not": [
-    "SketchUp dosyası (.skp) açılır, döner, ölçülür; dosyaya dokununca AXORA açılır",
-    "Araç çubuğunu tut; sola, sağa ya da yukarı sürükle",
-    "Malzemeye basılı tut: ölçeği, yönü ve açısı açılır"
+    "Diz: nesneyi yol boyunca, ızgarada ya da yüzeye serperek çoğalt",
+    "Korkuluk: köşe köşe çiz ya da kenara dokun; merdivene de eklenir",
+    "Merkezden çizilen yay artık daire dilimi olabilir"
   ]
 }
