@@ -1,13 +1,13 @@
 {
-  "kod": 56,
-  "ad": "0.41.0",
-  "apk": "axora-design-0.41.0.apk",
-  "boyut": 959162,
-  "sha256": "2babe59689232b8fb553168c3f31973ad133a9f23c8ec4553179e2d7ae1e8511",
+  "kod": 57,
+  "ad": "0.42.0",
+  "apk": "axora-design-0.42.0.apk",
+  "boyut": 971450,
+  "sha256": "ace20bc00cb013308ddc5e1d75c9237f3ca0f1447fa57efee8fe3252eec9bdd1",
   "enAz": 24,
   "not": [
-    "Cam cepheli hol ve salonlar da oda sayılır",
-    "SketchUp dosyasında yüzü eksik duvarlı odalar bulunur",
-    "Araba, alçak çit ve dolap oda sanılmaz"
+    "Son projen dokununca hemen, SketchUp dosyan çok daha kısa sürede açılır",
+    "Galeri boşluğu alandan düşer; tavana kadar açık kapı yeri odayı ayırır",
+    "Kurulamayan güncellemenin nedeni ve açılış süreleri Ayarlar’da yazar"
   ]
 }
