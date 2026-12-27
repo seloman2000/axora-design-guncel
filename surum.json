@@ -1,13 +1,13 @@
 {
-  "kod": 52,
-  "ad": "0.37.0",
-  "apk": "axora-design-0.37.0.apk",
-  "boyut": 955066,
-  "sha256": "391a28018b961415300d21502e4428596dff97bfcaa3d95e43b866b13eafb897",
+  "kod": 53,
+  "ad": "0.38.0",
+  "apk": "axora-design-0.38.0.apk",
+  "boyut": 959162,
+  "sha256": "c10ff6a1ae673016cf5dd291b5ddce7f61426f959fea0c3e424a48fd7ab96939",
   "enAz": 24,
   "not": [
-    "Büyük SketchUp dosyasından plan, kesit ve görünüş çizilir",
-    "Katlar ve odalar modelden bulunur, her kata ayrı plan",
-    "Modeldeki kısa oda yazıları planda odanın adı olur"
+    "Güncelleme yarıda kalırsa nedenini yazar, tarayıcıdan indirtir",
+    "Kurulum izni kapalıysa Ayarlar > Güncelleme'de İzin ver çıkar",
+    "Çizerken yeni sürüm gelince menü düğmesinde nokta görünür"
   ]
 }
