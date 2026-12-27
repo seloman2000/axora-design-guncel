@@ -1,13 +1,13 @@
 {
-  "kod": 49,
-  "ad": "0.34.0",
-  "apk": "axora-design-0.34.0.apk",
-  "boyut": 938682,
-  "sha256": "029bd22c5f88e67472d1cc33da6d96734d40d880542e2475bc1c7517925ecc56",
+  "kod": 50,
+  "ad": "0.35.0",
+  "apk": "axora-design-0.35.0.apk",
+  "boyut": 942778,
+  "sha256": "4ab00811418d6311fd0d2eff6c2ad6e8230a2054724400da03590a10cf89b5ed",
   "enAz": 24,
   "not": [
-    "DXF planından duvar, kapı ve pencere dosyadaki ölçüyle kurulur",
-    "İkinci plan üst kat olur, alttakinin üstüne oturur",
-    "Birimi yazmayan DXF'te birimi kapı boyundan tahmin eder, sorar"
+    "SketchUp dosyasındaki ölçü, yazı, kılavuz ve kesitler de açılır",
+    "SKP olarak alırken bunlar ve sahneler de yazılır",
+    "DXF planı ve yalnız çizgili gruplar da SKP'ye girer"
   ]
 }
