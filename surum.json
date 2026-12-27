@@ -1,13 +1,13 @@
 {
-  "kod": 47,
-  "ad": "0.32.0",
-  "apk": "axora-design-0.32.0.apk",
-  "boyut": 889530,
-  "sha256": "f441567fd3964c1979b3849e39b15bba93accfd8a17f7197a058c5e3c60e9095",
+  "kod": 48,
+  "ad": "0.33.0",
+  "apk": "axora-design-0.33.0.apk",
+  "boyut": 905914,
+  "sha256": "ba94a1ca46636d10766443a3d89e46573a01aa68c8a6e9aa44b40a347187fb25",
   "enAz": 24,
   "not": [
-    "PDF planı altlık olarak serilir; sayfa, bölge ve ölçek seçilir",
-    "Eğik çekilmiş plan fotoğrafı köşelerinden düzelir",
-    "Altlığın üstünden duvar ve oda çizmek kolaylaştı"
+    "PDF ya da fotoğraf planındaki duvarlar kendiliğinden bulunur, tek dokunuşla 3B olur",
+    "Kapı, pencere ve döşeme de birlikte kurulur; yanlış bulunanı dokunup çıkarırsın",
+    "Bunu ayır, Gruba gir, Kilitle ve Gizle çoklu seçimde çalışır, hata vermez"
   ]
 }
