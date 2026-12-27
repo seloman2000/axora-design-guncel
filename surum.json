@@ -1,13 +1,13 @@
 {
-  "kod": 57,
-  "ad": "0.42.0",
-  "apk": "axora-design-0.42.0.apk",
-  "boyut": 971450,
-  "sha256": "ace20bc00cb013308ddc5e1d75c9237f3ca0f1447fa57efee8fe3252eec9bdd1",
+  "kod": 58,
+  "ad": "0.43.0",
+  "apk": "axora-design-0.43.0.apk",
+  "boyut": 983738,
+  "sha256": "1bf2a7f338d2c565fd535ce91cc4c204c48b8d895d394fc05782593f828a972d",
   "enAz": 24,
   "not": [
-    "Son projen dokununca hemen, SketchUp dosyan çok daha kısa sürede açılır",
-    "Galeri boşluğu alandan düşer; tavana kadar açık kapı yeri odayı ayırır",
-    "Kurulamayan güncellemenin nedeni ve açılış süreleri Ayarlar’da yazar"
+    "AutoCAD (DWG) planını doğrudan aç; duvarlar, kapılar ve oda adları ondan kurulur",
+    "Çok yoğun planda hangi katmanların geleceğini sen seç",
+    "Aynı planı yeniden açınca üstüne çalıştığın proje gelir"
   ]
 }
