@@ -1,13 +1,13 @@
 {
-  "kod": 51,
-  "ad": "0.36.0",
-  "apk": "axora-design-0.36.0.apk",
-  "boyut": 946874,
-  "sha256": "749f89d438d1fc427f484d8aee814ebc0f6b7f37bf64c065e4a5b9096146b829",
+  "kod": 52,
+  "ad": "0.37.0",
+  "apk": "axora-design-0.37.0.apk",
+  "boyut": 955066,
+  "sha256": "391a28018b961415300d21502e4428596dff97bfcaa3d95e43b866b13eafb897",
   "enAz": 24,
   "not": [
-    "DXF planındaki yazılar ve ölçüler planın üstünde görünür.",
-    "Plandan duvar kurulunca odalar adını plandaki yazıdan alır.",
-    "Üç duvarın birleştiği köşede atlanan dış duvar düzeldi."
+    "Büyük SketchUp dosyasından plan, kesit ve görünüş çizilir",
+    "Katlar ve odalar modelden bulunur, her kata ayrı plan",
+    "Modeldeki kısa oda yazıları planda odanın adı olur"
   ]
 }
