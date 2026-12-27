@@ -1,13 +1,13 @@
 {
-  "kod": 50,
-  "ad": "0.35.0",
-  "apk": "axora-design-0.35.0.apk",
-  "boyut": 942778,
-  "sha256": "4ab00811418d6311fd0d2eff6c2ad6e8230a2054724400da03590a10cf89b5ed",
+  "kod": 51,
+  "ad": "0.36.0",
+  "apk": "axora-design-0.36.0.apk",
+  "boyut": 946874,
+  "sha256": "749f89d438d1fc427f484d8aee814ebc0f6b7f37bf64c065e4a5b9096146b829",
   "enAz": 24,
   "not": [
-    "SketchUp dosyasındaki ölçü, yazı, kılavuz ve kesitler de açılır",
-    "SKP olarak alırken bunlar ve sahneler de yazılır",
-    "DXF planı ve yalnız çizgili gruplar da SKP'ye girer"
+    "DXF planındaki yazılar ve ölçüler planın üstünde görünür.",
+    "Plandan duvar kurulunca odalar adını plandaki yazıdan alır.",
+    "Üç duvarın birleştiği köşede atlanan dış duvar düzeldi."
   ]
 }
