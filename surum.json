@@ -1,13 +1,12 @@
 {
-  "kod": 54,
-  "ad": "0.39.0",
-  "apk": "axora-design-0.39.0.apk",
+  "kod": 55,
+  "ad": "0.40.0",
+  "apk": "axora-design-0.40.0.apk",
   "boyut": 959162,
-  "sha256": "5d29c19eb04d010c255f2c9d0cd0a1980a1bf0623ff28f90939d677dcd844168",
+  "sha256": "45945bab96bca86c8c27ed409ae0194324e3b5d064a1eed819f392068c6c0c68",
   "enAz": 24,
   "not": [
-    "Arsada dönük duran bina paftada düz durur, ölçek büyür",
-    "SketchUp dosyasında daha çok oda bulunur, fazladan kat çıkmaz",
-    "Paftada yeni ayar: Yalnız bina ya da Bütün arsa"
+    "Güncelleme takılırsa Samsung'daki ayarın yerini söyler",
+    "Uygulamadan çıkınca kurulamayan sürüm artık yazılır"
   ]
 }
