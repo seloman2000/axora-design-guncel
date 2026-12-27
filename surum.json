@@ -1,13 +1,13 @@
 {
-  "kod": 48,
-  "ad": "0.33.0",
-  "apk": "axora-design-0.33.0.apk",
-  "boyut": 905914,
-  "sha256": "ba94a1ca46636d10766443a3d89e46573a01aa68c8a6e9aa44b40a347187fb25",
+  "kod": 49,
+  "ad": "0.34.0",
+  "apk": "axora-design-0.34.0.apk",
+  "boyut": 938682,
+  "sha256": "029bd22c5f88e67472d1cc33da6d96734d40d880542e2475bc1c7517925ecc56",
   "enAz": 24,
   "not": [
-    "PDF ya da fotoğraf planındaki duvarlar kendiliğinden bulunur, tek dokunuşla 3B olur",
-    "Kapı, pencere ve döşeme de birlikte kurulur; yanlış bulunanı dokunup çıkarırsın",
-    "Bunu ayır, Gruba gir, Kilitle ve Gizle çoklu seçimde çalışır, hata vermez"
+    "DXF planından duvar, kapı ve pencere dosyadaki ölçüyle kurulur",
+    "İkinci plan üst kat olur, alttakinin üstüne oturur",
+    "Birimi yazmayan DXF'te birimi kapı boyundan tahmin eder, sorar"
   ]
 }
