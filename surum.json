@@ -1,13 +1,13 @@
 {
-  "kod": 53,
-  "ad": "0.38.0",
-  "apk": "axora-design-0.38.0.apk",
+  "kod": 54,
+  "ad": "0.39.0",
+  "apk": "axora-design-0.39.0.apk",
   "boyut": 959162,
-  "sha256": "c10ff6a1ae673016cf5dd291b5ddce7f61426f959fea0c3e424a48fd7ab96939",
+  "sha256": "5d29c19eb04d010c255f2c9d0cd0a1980a1bf0623ff28f90939d677dcd844168",
   "enAz": 24,
   "not": [
-    "Güncelleme yarıda kalırsa nedenini yazar, tarayıcıdan indirtir",
-    "Kurulum izni kapalıysa Ayarlar > Güncelleme'de İzin ver çıkar",
-    "Çizerken yeni sürüm gelince menü düğmesinde nokta görünür"
+    "Arsada dönük duran bina paftada düz durur, ölçek büyür",
+    "SketchUp dosyasında daha çok oda bulunur, fazladan kat çıkmaz",
+    "Paftada yeni ayar: Yalnız bina ya da Bütün arsa"
   ]
 }
