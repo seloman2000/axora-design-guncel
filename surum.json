@@ -1,12 +1,13 @@
 {
-  "kod": 55,
-  "ad": "0.40.0",
-  "apk": "axora-design-0.40.0.apk",
+  "kod": 56,
+  "ad": "0.41.0",
+  "apk": "axora-design-0.41.0.apk",
   "boyut": 959162,
-  "sha256": "45945bab96bca86c8c27ed409ae0194324e3b5d064a1eed819f392068c6c0c68",
+  "sha256": "2babe59689232b8fb553168c3f31973ad133a9f23c8ec4553179e2d7ae1e8511",
   "enAz": 24,
   "not": [
-    "Güncelleme takılırsa Samsung'daki ayarın yerini söyler",
-    "Uygulamadan çıkınca kurulamayan sürüm artık yazılır"
+    "Cam cepheli hol ve salonlar da oda sayılır",
+    "SketchUp dosyasında yüzü eksik duvarlı odalar bulunur",
+    "Araba, alçak çit ve dolap oda sanılmaz"
   ]
 }
